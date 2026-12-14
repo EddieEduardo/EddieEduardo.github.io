@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 date: 2024-01-22
 venue: "Journal of Manufacturing Processes"
-authors: "Xujie He, Jing Jin, Duo Chen, Yiyuan Feng"
+authors: "<strong><em>Xujie He</em></strong>, Jing Jin<sup>*</sup>, Duo Chen, Yiyuan Feng"
 excerpt: "First-gen cylinder bore inspection system for automotive engines."
 paperurl: "/assets/papers/CBDetector.pdf"
 teaser_poster: "/images/pubs/第一代.png"
