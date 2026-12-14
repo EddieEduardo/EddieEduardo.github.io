@@ -173,3 +173,9 @@ body::before {
 .sidebar {
   background: transparent !important;
 }
+
+/* 正文段落两端对齐 */
+.page__content > p {
+  text-align: justify;
+  text-align-last: left;
+}
