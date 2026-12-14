@@ -32,6 +32,10 @@ Foundation models (multi-modality foundation models), open-set recognition, comp
 
 [View all publications]({{ base_path }}/publications/)
 
+## Research Projects
+
+- **China Postdoctoral Science Foundation, General Program (80th Round)**, Principal Investigator, 2026.
+  
 ## Honors and Awards
 
 - Silver Award, “CCB Cup” China International College Students’ Innovation Competition, 2025.
