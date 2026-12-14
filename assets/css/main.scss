@@ -139,3 +139,37 @@
   font-size: clamp(3.2rem, 8vw, 8rem);
   text-shadow: 0 3px 18px rgba(0,0,0,0.45);
 }
+
+/* 全站固定背景 */
+body {
+  background: transparent !important;
+  isolation: isolate;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.82),
+      rgba(255, 255, 255, 0.82)
+    ),
+    url("{{ '/images/industrial-bg.png' | relative_url }}");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 内容区域透出背景 */
+#main,
+.page,
+.page__inner-wrap,
+.page__content,
+.sidebar {
+  background: transparent !important;
+}
