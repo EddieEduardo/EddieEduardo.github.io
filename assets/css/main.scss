@@ -64,7 +64,7 @@
 .pub-card__thumb video{
   width:100% !important;
   height:140px !important;
-  object-fit:cover !important;
+  object-fit:contain !important;
   display:block !important;
   border-radius:0 !important;
 }
