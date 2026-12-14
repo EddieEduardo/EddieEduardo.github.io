@@ -155,8 +155,8 @@ body::before {
 
   background-image:
     linear-gradient(
-      rgba(255, 255, 255, 0.82),
-      rgba(255, 255, 255, 0.82)
+      rgba(255, 255, 255, 0.87),
+      rgba(255, 255, 255, 0.87)
     ),
     url("{{ '/images/industrial-bg.jpeg' | relative_url }}");
 
