@@ -158,7 +158,7 @@ body::before {
       rgba(255, 255, 255, 0.82),
       rgba(255, 255, 255, 0.82)
     ),
-    url("{{ '/images/industrial-bg.png' | relative_url }}");
+    url("{{ '/images/industrial-bg.jpeg' | relative_url }}");
 
   background-size: cover;
   background-position: center;
