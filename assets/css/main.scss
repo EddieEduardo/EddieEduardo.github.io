@@ -179,3 +179,20 @@ body::before {
   text-align: justify;
   text-align-last: left;
 }
+
+/* 正文字体 */
+.page__content {
+  font-family: Arial, "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  color: #333;
+}
+
+/* 正文段落 */
+.page__content > p {
+  text-align: justify;
+  text-align-last: left;
+  letter-spacing: normal;
+  word-spacing: normal;
+  hyphens: auto;
+}
