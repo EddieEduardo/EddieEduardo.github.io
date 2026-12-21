@@ -24,17 +24,18 @@ repository               : "EddieEduardo/EddieEduardo.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "何旭杰/HEXujie（Owen York）"
+  name             : "HEXujie"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. from Harbin Institute of Technology, specializing in computer vision applications for industrial inspection and maritime analysis."
   location         : "Harbin/China"
   employer         : #"Red Brick University"
   uri              : # URL
   email            : "hexujie@stu.hit.edu.cn" 
-  links:
-    - label: "CV"
-      icon: "fas fa-file-pdf"
-      url: "/files/中英文简历.pdf"
+  links: []
+  #links:
+    #- label: "CV"
+    #  icon: "fas fa-file-pdf"
+    #  url: "/files/中英文简历.pdf"
 
 
   # Academic websites
