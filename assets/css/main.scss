@@ -196,3 +196,15 @@ body::before {
   word-spacing: normal;
   hyphens: auto;
 }
+
+.pub-card__thumb--images {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pub-card .pub-card__thumb--images img {
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
