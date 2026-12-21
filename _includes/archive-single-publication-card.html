@@ -7,10 +7,11 @@
 {% endif %}
 
 {%- comment -%}
-fallback_poster 优先级：
-1) post.teaser_poster（绝对路径 /images/...）
-2) post.header.teaser（pubs/xxx.jpg -> /images/pubs/xxx.jpg）
+  fallback_poster 优先级：
+  1) post.teaser_poster
+  2) post.header.teaser
 {%- endcomment -%}
+
 {% assign fallback_poster = nil %}
 {% if post.teaser_poster %}
   {% assign fallback_poster = post.teaser_poster | prepend: base_path %}
@@ -24,51 +25,84 @@ fallback_poster 优先级：
 
 <div class="pub-card">
 
-  {%- comment -%} Case A: multiple videos (stacked) {%- endcomment -%}
-  {% if post.teaser_videos %}
+  {%- comment -%} 多张图片上下排列 {%- endcomment -%}
+  {% if post.teaser_images %}
+    <div class="pub-card__thumb pub-card__thumb--images">
+      {% for img in post.teaser_images %}
+        <img
+          src="{{ img | relative_url }}"
+          alt="{{ post.title | escape }}"
+          loading="lazy"
+        >
+      {% endfor %}
+    </div>
+
+  {%- comment -%} 多个视频上下排列 {%- endcomment -%}
+  {% elsif post.teaser_videos %}
     <div class="pub-card__thumb pub-card__thumb--stack">
       {% for v in post.teaser_videos %}
         {% assign v_src = v.src | default: v %}
         {% assign v_poster = v.poster %}
 
-        <video class="pub-card__video"
-               autoplay muted loop playsinline
-               {% if v_poster %}
-                 preload="none" poster="{{ v_poster | prepend: base_path }}"
-               {% elsif fallback_poster %}
-                 preload="none" poster="{{ fallback_poster }}"
-               {% else %}
-                 preload="metadata"
-               {% endif %}>
-          <source src="{{ v_src | prepend: base_path }}" type="video/mp4">
+        <video
+          class="pub-card__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          {% if v_poster %}
+            preload="none"
+            poster="{{ v_poster | prepend: base_path }}"
+          {% elsif fallback_poster %}
+            preload="none"
+            poster="{{ fallback_poster }}"
+          {% else %}
+            preload="metadata"
+          {% endif %}
+        >
+          <source
+            src="{{ v_src | prepend: base_path }}"
+            type="video/mp4"
+          >
         </video>
       {% endfor %}
     </div>
 
-  {%- comment -%} Case B: single video {%- endcomment -%}
+  {%- comment -%} 单个视频 {%- endcomment -%}
   {% elsif post.teaser_video %}
     <div class="pub-card__thumb">
-      <video class="pub-card__video"
-             autoplay muted loop playsinline
-             {% if fallback_poster %}
-               preload="none" poster="{{ fallback_poster }}"
-             {% else %}
-               preload="metadata"
-             {% endif %}>
-        <source src="{{ post.teaser_video | prepend: base_path }}" type="video/mp4">
+      <video
+        class="pub-card__video"
+        autoplay
+        muted
+        loop
+        playsinline
+        {% if fallback_poster %}
+          preload="none"
+          poster="{{ fallback_poster }}"
+        {% else %}
+          preload="metadata"
+        {% endif %}
+      >
+        <source
+          src="{{ post.teaser_video | prepend: base_path }}"
+          type="video/mp4"
+        >
       </video>
     </div>
 
-  {%- comment -%} Case C: image only {%- endcomment -%}
+  {%- comment -%} 单张图片 {%- endcomment -%}
   {% elsif teaser %}
     <div class="pub-card__thumb">
-      <img src=
+      <img
         {% if teaser contains "://" %}
-          "{{ teaser }}"
+          src="{{ teaser }}"
         {% else %}
-          "{{ teaser | prepend: "/images/" | prepend: base_path }}"
+          src="{{ teaser | prepend: '/images/' | prepend: base_path }}"
         {% endif %}
-      alt="">
+        alt="{{ post.title | escape }}"
+        loading="lazy"
+      >
     </div>
   {% endif %}
 
@@ -78,7 +112,9 @@ fallback_poster 优先级：
     </div>
 
     {% if post.authors %}
-      <div class="pub-card__authors">{{ post.authors }}</div>
+      <div class="pub-card__authors">
+        {{ post.authors }}
+      </div>
     {% endif %}
 
     {% if post.venue %}
@@ -89,12 +125,17 @@ fallback_poster 优先级：
 
     {% if post.paperurl %}
       <div class="pub-card__links">
-        <a href="{{ post.paperurl }}" target="_blank">Paper</a>
+        <a href="{{ post.paperurl }}" target="_blank" rel="noopener">
+          Paper
+        </a>
       </div>
     {% endif %}
 
     {% if post.excerpt %}
-      <div class="pub-card__excerpt">{{ post.excerpt | markdownify }}</div>
+      <div class="pub-card__excerpt">
+        {{ post.excerpt | markdownify }}
+      </div>
     {% endif %}
   </div>
+
 </div>
