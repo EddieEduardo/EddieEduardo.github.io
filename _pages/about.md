@@ -35,7 +35,16 @@ Foundation models (multi-modality foundation models), open-set recognition, comp
 ## Research Projects
 
 - **China Postdoctoral Science Foundation, General Program (80th Round)**, Principal Investigator, 2026.
-  
+
+## Granted Invention Patents
+
+1. Jing Jin, **_Xujie He_**, Duo Chen, Yiyuan Feng, Pengtang Li. **A highly generalizable defect detection method for the inner surfaces of automotive camshaft mounting bores.** Chinese Invention Patent No. ZL202311766600.4, granted October 27, 2026.
+2. Jing Jin, **_Xujie He_**, Yu Jiang. **A multi-aircraft tracking method and system based on visible-light images.** Chinese Invention Patent No. ZL202211633089.6, granted March 24, 2026.
+3. **_Xujie He_**, Jing Jin, Yi Liu, Yanan Guo. **An image classification method based on a high-accuracy lightweight feature extraction network.** Chinese Invention Patent No. ZL202210843597.0, granted November 25, 2025.
+4. Jing Jin, **_Xujie He_**. **A vision-based high-accuracy defect detection method for the inner surfaces of automotive engine cylinder bores.** Chinese Invention Patent No. ZL202310562059.9, granted September 12, 2025.
+5. Wen Zhang, **_Xujie He_**, Zhi Zhang, Li Su, Jinhang He, Hao Song, Haohao Cui. **A multiple ship tracking method based on multidimensional information fusion.** Chinese Invention Patent No. ZL202010333573.1, granted July 15, 2022.
+6. Wen Zhang, **_Xujie He_**, Zhi Zhang, Li Su, Hao Song, Haohao Cui, Qiuyun Zhang, Jinhang He. **A ship segmentation method based on integrated image information under sea-sky backgrounds.** Chinese Invention Patent No. ZL201911388248.9, granted June 17, 2022.
+
 ## Honors and Awards
 
 - Silver Award, “CCB Cup” China International College Students’ Innovation Competition, 2025.
